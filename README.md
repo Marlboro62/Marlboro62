@@ -5,7 +5,7 @@ Passionné de domotique et de homelab. Je crée des **cartes Lovelace** et des
 
 ## 🧩 Mes projets
 
-- [content-card-linky-new](https://github.com/Marlboro62/content-card-linky-new) : carte pour MyElectricalData (mode client)
+- [content-card-linky-new](https://github.com/Marlboro62/content-card-linky-new) : carte pour Linky TIC (mode client)
 - [content-card-linky-v2](https://github.com/Marlboro62/content-card-linky-v2) : carte Linky classique, Tempo, HC/HP
 - [meteo-card](https://github.com/Marlboro62/meteo-card) : cartes météo en français
 - [tracker](https://github.com/Marlboro62/tracker) : présence et état du téléphone
